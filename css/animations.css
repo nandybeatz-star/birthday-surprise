@@ -1,0 +1,51 @@
+/* ==========================
+   Envelope Animation
+========================== */
+
+.envelope{
+    width:400px;
+    height:260px;
+    margin:80px auto;
+    position:relative;
+    cursor:pointer;
+    perspective:1000px;
+}
+
+.front{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:#c89b61;
+    border-radius:12px;
+    z-index:5;
+    transition:1s;
+    transform-origin:top;
+}
+
+.paper{
+    position:absolute;
+    width:90%;
+    height:90%;
+    left:5%;
+    top:5%;
+    background:white;
+    border-radius:10px;
+    padding:25px;
+    overflow-y:auto;
+    z-index:1;
+}
+
+.envelope.open .front{
+    transform:rotateX(-180deg);
+}
+
+.paper h1{
+    text-align:center;
+    color:#0b8f55;
+    margin-bottom:20px;
+}
+
+.paper p{
+    white-space:pre-wrap;
+    line-height:1.8;
+}
